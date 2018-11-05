@@ -1,0 +1,1 @@
+Dette virker på en måste slik at det enten blir bedre eller dårligere
